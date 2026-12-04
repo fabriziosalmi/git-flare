@@ -35,6 +35,7 @@ const NPM_ENV = {
 const PM_CONFIGS = ['.npmrc', '.yarnrc', '.yarnrc.yml', '.pnpmfile.cjs'];
 const LIVE_TEST_USER_PROCS = `for f in /proc/[0-9]*/status; do awk '/^State:/{s=$2} /^Uid:/{u=$2} END{if (u == 1000 && s != "Z") print FILENAME}' "$f" 2>/dev/null; done`;
 // Everything the test user can write outside the run's own directories, wiped before every run.
+// slopless-disable-next-line VBC-019 -- fixed paths inside the test sandbox container that are wiped before every run
 const USER_WRITABLE = ['/tmp', '/var/tmp', '/dev/shm', '/dev/mqueue', '/home/node'];
 const INACTIVITY_MS = 10 * 60_000;
 const dec = new TextDecoder();
