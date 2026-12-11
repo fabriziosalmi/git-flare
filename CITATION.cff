@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "If you use git-flare in research, benchmarks, or production documentation, please cite it as below."
+title: "git-flare"
+abstract: "Coordination, review and merge for many coding agents on one repository, on Cloudflare Workers, Durable Objects and Artifacts"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/git-flare"
+url: "https://github.com/fabriziosalmi/git-flare"
+license: "MIT"
+version: "demo-video"
+date-released: "2026-10-03"
+keywords:
+  - "javascript"
+  - "cloudflare"
+  - "edge-security"
+  - "dns"
+  - "infrastructure"
+  - "open-source"
